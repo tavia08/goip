@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2027 고입 상담 가이드</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>2027 고입 상담 가이드</h1>
+    <p>공식 입학전형요강을 바탕으로 정리한 상담용 사이트</p>
+
+    <section>
+      <h2>학교 목록</h2>
+      <ul>
+        <li>서울과학고</li>
+        <li>청심국제고</li>
+        <li>세종예술고</li>
+        <li>공주마이스터고</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
